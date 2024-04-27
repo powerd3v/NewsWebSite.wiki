@@ -3,20 +3,20 @@
 ## step 1 : create project
 
 1 - open visual studio and hit create a new project button <br>
-![Visual Studio Step 1!](Assets/1-1.png "open visual studio and hit create a new project button")
+![Visual Studio Step 1!](https://raw.githubusercontent.com/powerd3v/NewsWebSite/master/Assets/1-1.png "open visual studio and hit create a new project button")
 2 - select blazor web server then click next <br>
-![Visual Studio Step 2!](Assets/1-2.png "select blazor web server then click next")
+![Visual Studio Step 2!](https://raw.githubusercontent.com/powerd3v/NewsWebSite/master/Assets/1-2.png "select blazor web server then click next")
 3 - name the project NewsWebSite and hit next button <br>
-![Visual Studio Step 3!](Assets/1-3.png "name the project NewsWebSite and hit next button")
+![Visual Studio Step 3!](https://raw.githubusercontent.com/powerd3v/NewsWebSite/master/Assets/1-3.png "name the project NewsWebSite and hit next button")
 4 - select dotnet 8 and uncheck include sample pages then hit the create button <br>
-![Visual Studio Step 4!](Assets/1-4.png "select dotnet 8 and uncheck include sample pages then hit the create button")
+![Visual Studio Step 4!](https://raw.githubusercontent.com/powerd3v/NewsWebSite/master/Assets/1-4.png "select dotnet 8 and uncheck include sample pages then hit the create button")
 
 ## step 2 : Add Package refrences
 
 1 - right click on dependencies in solution explorer <br>
 2 - select manage nuget Packages <br>
 3 - switch to browes tab <br>
-![Visual Studio Nuget Package Manager!](Assets/1-5.png "open nuget package manager and switch to Browes tab")
+![Visual Studio Nuget Package Manager!](https://raw.githubusercontent.com/powerd3v/NewsWebSite/master/Assets/1-5.png "open nuget package manager and switch to Browes tab")
 4 - write these libreries in search bar:
 `Microsoft.EntityFrameworkCore` - `Microsoft.EntityFrameworkCore.SqlServer` - `Microsoft.EntityFrameworkCore.Tools` - `Microsoft.AspNetCore.Identity.EntityFrameworkCore` <br>
 5 - install each one with version 8.0.4 <br>
